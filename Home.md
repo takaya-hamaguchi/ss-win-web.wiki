@@ -71,3 +71,31 @@ blockquote要素として扱われます。"
 >> "ネストブロック"
 
 > "終了"
+
+# リンク
+### 通常リンク
+「グーグル →  [Google](http://www.google.co.jp "link title Google")」
+
+### 参照リンク
+「グーグル →  [Google][1]」
+[1]: http://www.google.co.jp "link title Google"
+
+### ページ内リンク
+<a name ="pos1">Target Pos1
+
+〜略〜
+
+[Go Target Pos1](#pos1) ←(ここをクリックすると##\<a name =pos1">Target Pos1 へ飛ぶ)  
+
+[pos1]: https://github.com/non3/markdown-memo/blob/master/makedown.md#pos1 "pos1へのリンク"
+
+### 他ページのページ内リンク
+README.md ↓↓
+
+* <a name="linkpos1">リンク
+
+markdown.md ↓↓
+
+[Go README.md リンク][linkpos1]←(ここをクリックするとREADME.mdのリンク へ飛ぶ)
+
+[linkpos1]: https://github.com/non3/markdown-memo/blob/master/README.md#linkpos1 "README.mdのリンクへのリンク"
