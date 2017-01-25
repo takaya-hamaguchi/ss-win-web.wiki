@@ -99,3 +99,36 @@ markdown.md ↓↓
 [Go README.md リンク][linkpos1]←(ここをクリックするとREADME.mdのリンク へ飛ぶ)
 
 [linkpos1]: https://github.com/non3/markdown-memo/blob/master/README.md#linkpos1 "README.mdのリンクへのリンク"
+
+### 画像リンク
+![Firefox]
+[Firefox]: http://getfirefox.jp/b/120x90_1_white  "ファイヤーフォックス"
+
+# 水平線
+- - -
+---
+* * *
+***
+*********
+---------
+
+# テーブル
+|リンゴ|ブドウ|バナナ|
+|---|---|---|
+|10|20|30|
+
+<table>
+    <tr>
+        <td>リンゴ</td>
+        <td>ブドウ</td>
+        <td>バナナ</td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>20</td>
+        <td>30</td>
+    </tr>
+</table>
+
+# 取り消し線
+~~取り消し線~~
