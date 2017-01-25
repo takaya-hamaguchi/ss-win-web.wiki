@@ -1,30 +1,51 @@
 Welcome to the ss-win-web wiki!
 
-|リンゴ|ブドウ|バナナ|
-|---|---|---|
-|10|20|30<br>改行|
-|40|50|60<br>改行|
-|70|80|90<br>改行|
+# テキストの強調
+*強調* もしくは _強調_（斜体として表現されることが多い）
 
-<table>
-    <tr>
-        <th>リンゴ</th>
-        <th>ブドウ</th>
-        <th>バナナ</th>
-    </tr>
-    <tr>
-        <td>10</td>
-        <td>20</td>
-        <td>30<br>改行</td>
-    </tr>
-    <tr>
-        <td>40</td>
-        <td>50</td>
-        <td>60</td>
-    </tr>
-    <tr>
-        <td>70</td>
-        <td>80</td>
-        <td>90</td>
-    </tr>
-</table>
+**強い強調** もしくは __強い強調__（太字として表現されることが多い）
+
+# コード
+## スペース4つ
+    1行目
+    2行目
+    3行目
+## `3つ
+``` 
+1行目
+2行目
+3行目
+``` 
+
+# シンタックスハイライト
+```c
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+  printf("%s\n", "Hello, World");
+  return 0;
+}
+```
+
+# リスト
+## 箇条書き
+* list 1
+    * list 1 - 1
+        * list 1 - 1 - 1
+        * list 1 - 1 - 2
+    * list 1 - 2 
+    * list 1 - 3
+* list 2
+* list 3
+
+## 順序付き
+1. list 1
+    1. list 1 - 1
+        1. list 1 - 1 - 1
+        * list 1 - 1 - 2
+    * list 1 - 2 
+    * list 1 - 3
+* list 2
+* list 3
+
