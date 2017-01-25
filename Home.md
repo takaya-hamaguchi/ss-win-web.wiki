@@ -1,5 +1,6 @@
 Welcome to the ss-win-web wiki!
 
 
-|col1|col2|
-|data1|data2|
+|リンゴ|ブドウ|バナナ|
+|---|---|---|
+|10|20|30|
